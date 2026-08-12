@@ -1,0 +1,1 @@
+window.runMonthCounter=function(onComplete){var d=DOM,m=1;function tick(){d.counter.textContent=m;if(m>=APP_CONFIG.totalMonths){onComplete();return}var t=m/(APP_CONFIG.totalMonths-1),delay=Math.round(APP_CONFIG.counterStartMs+(APP_CONFIG.counterEndMs-APP_CONFIG.counterStartMs)*Math.pow(t,2.2));m++;setTimeout(tick,delay)}tick()};

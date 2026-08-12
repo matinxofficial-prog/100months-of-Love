@@ -1,0 +1,1 @@
+window.APP_CONFIG={totalPhotos:150,totalMonths:100,favoritePhoto:11,loadingMs:3500,photoStartMs:500,photoEndMs:90,counterStartMs:80,counterEndMs:420,letterDelayMs:35};

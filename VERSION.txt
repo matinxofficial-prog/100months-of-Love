@@ -1,0 +1,4 @@
+100 Months of Love - 150 Photo Slow-to-Fast Version
+Photo count: 150
+Pacing: approximately 500ms -> 90ms per photo
+Final favorite: Photo 11

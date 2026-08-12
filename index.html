@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>100 Months of Love ❤️</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loadingScreen">
+  <div class="loadingGlow"></div>
+  <div class="loadingCenter"><div class="heartRing"></div><div class="heartIcon">❤️</div></div>
+  <div class="loadingTitle">Loading our story...</div>
+  <div class="loadingSubtitle">100 months of memories are waiting for you.</div>
+</div>
+
+<div id="background"><div id="goldParticles"></div><div id="floatingHearts"></div></div>
+
+<main id="mainContent">
+<section class="storyCard">
+<div class="cardGlow"></div><div class="cardBorder"></div>
+<span class="cornerHeart topLeft">❤️</span><span class="cornerHeart topRight">❤️</span>
+<span class="cornerHeart bottomLeft">❤️</span><span class="cornerHeart bottomRight">❤️</span>
+
+<div class="titleWrapper">
+  <h1 id="journeyTitle">Our Beautiful Journey Together</h1>
+  <div class="titleUnderline"></div>
+</div>
+
+<div class="photoWrapper">
+  <div class="photoGlow"></div>
+  <div class="photoFrame">
+  <img id="photoA" class="photoLayer activePhoto" src="photos/1.jpg" alt="Memory">
+  <img id="photoB" class="photoLayer" src="photos/2.jpg" alt="Memory">
+</div>
+</div>
+
+<div class="counterWrapper">
+  <div class="counterLabel">Months of Love</div>
+  <div id="counter">1</div>
+  <div class="counterCaption">and every month is another beautiful memory</div>
+</div>
+
+<div class="timeline"><span class="line"></span><span class="timelineText">Beautiful Days Together</span><span class="line"></span></div>
+
+<div class="journeyStory">
+<p>Every smile became a memory.</p>
+<p>Every ordinary day became something worth remembering.</p>
+<p>Every challenge gave us another reason to hold on.</p>
+<p>Every month brought us a little closer to this moment.</p>
+<p>And somehow, 100 months became our beautiful story.</p>
+</div>
+
+<div id="celebration">
+  <div class="celebrationStars">✨ 💛 ✨</div>
+  <h2>100 Months of Love</h2>
+  <h3>And I would still choose you...</h3>
+  <h1>Every Single Time.</h1>
+</div>
+
+<div id="favoritePhotoSection">
+  <div class="favoriteGlow"></div>
+  <img id="favoritePhoto" src="photos/11.jpg" alt="Favorite Memory">
+</div>
+
+<div class="quoteSection">
+  <div class="quoteMark">❝</div>
+  <div class="quoteText">100 months later...<br>and I would still choose you.</div>
+  <div class="quoteMark">❞</div>
+</div>
+</section>
+</main>
+
+<section id="letterSection">
+<div class="letterCard"><h2>A Letter For You ❤️</h2><div id="typedLetter"></div></div>
+</section>
+
+<div id="replayContainer"><button id="replayButton">Replay Our Story ❤️</button></div>
+<button id="musicButton">🎵</button>
+
+<div id="endingOverlay">
+<div class="endingGlow"></div>
+<div class="endingContent">
+<div class="endingHeart">❤️</div>
+<h1>Happy 100 Months of Love</h1>
+<h2>100 beautiful months together</h2>
+<p>And this is only the beginning of forever.</p>
+</div>
+</div>
+
+<canvas id="sparkCanvas"></canvas>
+<canvas id="fireworkCanvas"></canvas>
+<canvas id="confettiCanvas"></canvas>
+
+<audio id="bgMusic" loop preload="auto"><source src="music/oursong.mp3" type="audio/mpeg"></audio>
+
+<script src="js/config.js"></script>
+<script src="js/dom.js"></script>
+<script src="js/particles.js"></script>
+<script src="js/slideshow.js"></script>
+<script src="js/counter.js"></script>
+<script src="js/photoTimeline.js"></script>
+<script src="js/effects.js"></script>
+<script src="js/letter.js"></script>
+<script src="js/music.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
